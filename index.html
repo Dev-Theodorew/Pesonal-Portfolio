@@ -10,7 +10,10 @@
     />
 
     <title>Personal Portfolio</title>
-
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
@@ -34,9 +37,9 @@
       <!-- Hero Section -->
       <section id="home" class="hero">
         <div class="container hero-content">
-          <p class="hero-subtitle">FRONT-END DEVELOPER</p>
-          <h1>Building digital</h1>
-          <p class="hero-description">
+          <p class="hero-subtitle animate__animated animate__fadeInDown">FRONT-END DEVELOPER</p>
+          <h1 class="animate__animated animate__fadeInUp">Building digital</h1>
+          <p class="hero-description animate__animated animate__fadeInUp">
             I create modern, responsive, and user-friendly websites with a focus
             on clean code and thoughtful design.
           </p>
@@ -51,11 +54,11 @@
       <section id="about" class="about">
         <div class="container about-content">
           <p class="section-subtitle">ABOUT ME</p>
-          <h2>
+          <h2 class="scroll-animate">
             Turning ideas into
             <span>digital experiences</span>
           </h2>
-          <p class="about-description">
+          <p class="about-description scroll-animate">
             I'm a front-end developer focused on building modern, responsive,
             and accessible websites. I enjoy turning ideas into clean and
             functional web experiences while continuously improving my skills.
@@ -66,18 +69,18 @@
       <!-- Skills Section -->
       <section id="skills" class="skills">
         <div class="container skills-content">
-          <p class="section-subtitle">MY SKILLS</p>
-          <h2>
+          <p class="section-subtitle scroll-animate">MY SKILLS</p>
+          <h2 class="scroll-animate">
             Technologies
             <span>Work with.</span>
           </h2>
           <div class="skills-list">
-            <div class="skill-item">HTML5</div>
-            <div class="skill-item">CSS3</div>
-            <div class="skill-item">Java Script</div>
-            <div class="skill-item">React</div>
-            <div class="skill-item">Git</div>
-            <div class="skill-item">GitHub</div>
+            <div class="skill-item scroll-animate">HTML5</div>
+            <div class="skill-item scroll-animate">CSS3</div>
+            <div class="skill-item scroll-animate">Java Script</div>
+            <div class="skill-item scroll-animate">React</div>
+            <div class="skill-item scroll-animate">Git</div>
+            <div class="skill-item scroll-animate">GitHub</div>
           </div>
         </div>
       </section>
@@ -85,10 +88,10 @@
       <!-- Projects Section -->
       <section id="projects" class="projects">
         <div class="container projects-content">
-          <p class="section-subtitle">MY WORK</p>
-          <h2>Selected <span>Projects.</span></h2>
+          <p class="section-subtitle scroll-animate">MY WORK</p>
+          <h2 class="scroll-animate">Selected <span>Projects.</span></h2>
           <div class="projects-grid">
-            <article class="project-card">
+            <article class="project-card scroll-animate">
               <div class="project-image">
                 <!-- Project image goes here -->
               </div>
@@ -108,9 +111,9 @@
       <!-- Contact Section -->
       <section id="contact" class="contact">
         <div class="container contact-content">
-          <p class="section-subtitle">GET IN TOUCH</p>
-          <h2>Have a project in <span>mind?</span></h2>
-          <p class="contact-description">
+          <p class="section-subtitle scroll-animate">GET IN TOUCH</p>
+          <h2 class="scroll-animate">Have a project in <span>mind?</span></h2>
+          <p class=" contact-description scroll-animate">
             I'm always interested in learning, collaborating, and working on
             interesting projects. Feel free to get in touch.
           </p>
@@ -122,7 +125,13 @@
     </main>
 
     <!-- Footer -->
-    <footer></footer>
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#home" class="logo"> Theodore <span>.</span> </a>
+        <p class="footer-text">Designing & Built by Theodore</p>
+        <p class="footer-copyright">@ 2026 Theodore. All reserved</p>
+      </div>
+    </footer>
 
     <script src="js/script.js"></script>
   </body>
