@@ -14,6 +14,15 @@ body {
   font-family: "Inter", sans-serif;
   background-color: #0c0c0e;
   color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+main {
+  flex: 1;
 }
 a {
   text-decoration: none;
@@ -63,6 +72,13 @@ ul {
 }
 .nav-links a:hover {
   color: #ffffff;
+}
+.nav-links a.active-link {
+  color: #a78bfa;
+}
+
+.nav-links a.active-link::after {
+  width: 100%;
 }
 
 /* Contact Button */
@@ -294,7 +310,7 @@ ul {
 }
 /* Projects Section */
 .projects {
-  padding: 120px 0;
+  padding: 70px 0;
   border-top: 1px solid #1f1f23;
 }
 
@@ -303,7 +319,7 @@ ul {
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -2px;
-  margin-bottom: 45px;
+  margin-bottom: 30px;
 }
 .projects h2 span {
   color: #8b5cf6;
@@ -333,7 +349,7 @@ ul {
 /* Project Image */
 .project-image {
   width: 100%;
-  height: 240px;
+  height: 200px;
   background-color: #202024;
   border-bottom: 1px solid #29292e;
 }
@@ -367,7 +383,6 @@ ul {
 .project-links {
   display: flex;
   gap: 20px;
-
 }
 .project-links a {
   color: #8b5cf6;
@@ -398,7 +413,7 @@ ul {
     .projects-grid {
       grid-template-columns: 1fr;
     }
-    .project-card{
+    .project-card {
       margin-bottom: 50px;
     }
   }
@@ -620,4 +635,8 @@ section {
   border: 1px solid rgba(139, 92, 246, 0.2);
   padding: 6px 12px;
   border-radius: 20px;
+}
+
+main > section[hidden] {
+  display: none !important;
 }
